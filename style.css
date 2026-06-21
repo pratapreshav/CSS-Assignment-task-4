@@ -1,0 +1,225 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #e6e6e6;
+    font-family: Georgia, serif;
+}
+
+.main {
+    width: 100%;
+    padding: 10px;
+}
+
+/* Section 1 */
+
+.section1 {
+    text-align: center;
+    font-size: 35px;
+    font-weight: bold;
+    text-decoration: underline;
+    padding: 10px;
+    margin-bottom: 15px;
+    background: linear-gradient(to right, red, green, yellow);
+}
+
+/* Section 2 */
+
+.section2 {
+    width: 55%;
+    margin: auto;
+    background-color: mediumturquoise;
+    border: 2px solid red;
+    border-radius: 20px;
+    padding: 15px;
+}
+
+.section2 ul {
+    width: fit-content;
+    margin: auto;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* Section 3 */
+
+.section3 {
+    margin-top: 30px;
+    background-color: aquamarine;
+    border: 2px solid black;
+    border-radius: 20px;
+    padding: 20px;
+}
+
+.box1 {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.p1 {
+    width: 30%;
+    min-width: 250px;
+    background-color: cyan;
+    border: 2px solid green;
+    border-radius: 20px;
+    text-align: center;
+    padding: 20px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.box4 {
+    display: flex;
+    justify-content: center;
+}
+
+.box4 .p1 {
+    width: 400px;
+}
+
+/* Section 4 */
+
+.section4 {
+    margin-top: 25px;
+    text-align: center;
+    padding: 10px;
+    font-size: 25px;
+    text-decoration: underline;
+    background: linear-gradient(to right, red, orange, yellow);
+}
+
+/* Section 5 */
+
+.section5 {
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 40px 20px;
+    background: radial-gradient(circle, blue, cyan, green);
+}
+
+.box5 {
+    width: 220px;
+    background: yellow;
+    border: 2px solid red;
+    border-radius: 15px;
+    text-align: center;
+    padding: 20px;
+}
+
+.p2 {
+    margin: 15px 0;
+    color: brown;
+    font-size: 22px;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+/* Section 6 */
+
+.section6 {
+    margin-top: 20px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: auto auto auto auto;
+    border: 2px solid black;
+}
+
+.h {
+    grid-column: 1 / 5;
+    background-color: red;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    font-size: 35px;
+}
+
+.one {
+    background-color: lightgreen;
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+    text-align: center;
+    padding: 15px;
+}
+
+.two {
+    background-color: lightblue;
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+    text-align: center;
+    padding: 15px;
+}
+
+.three {
+    background-color: blue;
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+    padding: 15px;
+}
+
+.four {
+    background-color: black;
+    color: white;
+    padding: 10px;
+}
+
+.four ol {
+    margin-left: 20px;
+}
+
+.four li {
+    margin-bottom: 8px;
+    text-decoration: underline;
+}
+
+.five {
+    grid-column: 1 / 4;
+    background-color: orange;
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+    padding: 15px;
+}
+
+.last {
+    grid-column: 1 / 5;
+    background-color: cyan;
+    text-align: center;
+    font-size: 35px;
+    font-weight: bold;
+    text-decoration: underline;
+    padding: 10px;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+
+    .box1 {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .p1 {
+        width: 90%;
+    }
+
+    .section6 {
+        grid-template-columns: 1fr;
+    }
+
+    .h,
+    .five,
+    .last {
+        grid-column: auto;
+    }
+}
